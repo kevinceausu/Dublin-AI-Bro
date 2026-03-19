@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dublin AI Bro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+  <div class="navbar-inner">
+  <div class="logo-text">Dublin AI Bro</div>
+
+  <div class="nav-logo">
+    <img src="images/logo.png" alt="Dublin AI Bro Logo" />
+  </div>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+
+  <section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <p class="tag">AI Automation for Dublin Businesses</p>
+
+      <h1>
+        We build <span class="highlight">smart websites</span> and AI
+        tools that save time and win more customers.
+      </h1>
+
+      <p class="subtitle">
+        Chatbots, automation, and modern business websites designed to help
+        local businesses grow faster and serve customers better.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#demo" class="btn primary-btn">See Demo</a>
+        <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-box">
+          <h3>24/7</h3>
+          <p>Customer support automation</p>
+        </div>
+        <div class="stat-box">
+          <h3>Fast</h3>
+          <p>Modern websites built for business</p>
+        </div>
+        <div class="stat-box">
+          <h3>Local</h3>
+          <p>Dublin-focused service and support</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="section-shell">
+    <h2>Our Services</h2>
+    <p class="section-intro">
+      Practical AI and web solutions for small businesses that want to save
+      time, look more professional, and convert more customers.
+    </p>
+
+    <div class="service-cards">
+      <div class="card">
+        <div class="card-icon">💬</div>
+        <h3>AI Chatbots</h3>
+        <p>
+          Answer customer questions instantly, capture leads, and stay
+          available even outside business hours.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚙️</div>
+        <h3>Business Automation</h3>
+        <p>
+          Reduce repetitive work with AI-powered workflows for enquiries,
+          support, booking, and follow-ups.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>Modern Websites</h3>
+        <p>
+          Clean, fast, premium-looking websites that help local businesses
+          stand out and build trust.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <div class="section-shell">
+    <h2>Pricing</h2>
+    <p class="section-intro">
+      Clear starting prices for modern websites and AI-powered business solutions.
+    </p>
+
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>Starter Website</h3>
+        <p class="price">From €799</p>
+        <p class="pricing-text">
+          Ideal for small local businesses that need a clean, professional online presence.
+        </p>
+        <ul>
+          <li>Modern responsive design</li>
+          <li>Up to 3 sections/pages</li>
+          <li>Contact section</li>
+          <li>Mobile-friendly layout</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card featured">
+        <h3>Business Website</h3>
+        <p class="price">From €1,499</p>
+        <p class="pricing-text">
+          Best for businesses that want a stronger online presence and more credibility.
+        </p>
+        <ul>
+          <li>Custom multi-section website</li>
+          <li>Professional design</li>
+          <li>Contact form</li>
+          <li>Conversion-focused layout</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card">
+  <h3>Website + AI Chatbot</h3>
+  <p class="price">From €1,999</p>
+  <p class="pricing-text">
+    A modern website combined with an AI chatbot to automate customer interactions.
+  </p>
+  <ul>
+    <li>Everything in Business Website</li>
+    <li>Custom chatbot integration</li>
+    <li>Business-specific chatbot setup</li>
+    <li>AI-ready system</li>
+  </ul>
+
+  <p class="subscription">
+    + €49/month for AI usage & support
+  </p>
+</div>
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="demo">
+  <div class="section-shell">
+    <h2>Live Demo</h2>
+    <p class="section-intro">
+      Try this sample AI assistant experience for a local business website.
+    </p>
+
+    <div class="chatbot-demo">
+      <div class="chatbot-left">
+        <span class="mini-badge">Demo Assistant</span>
+        <h3>Show clients how AI can answer questions instantly.</h3>
+        <p>
+          This sample chatbot simulates how a business website assistant can
+          help customers with services, pricing, opening hours, and bookings.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">24/7 instant replies</div>
+          <div class="feature-item">Lead capture potential</div>
+          <div class="feature-item">Great for local businesses</div>
+        </div>
+      </div>
+
+      <div class="chatbot-box">
+        <div class="chatbot-header">
+          <div>
+            <h4>Dublin AI Bro Assistant</h4>
+            <span>Online now</span>
+          </div>
+        </div>
+
+        <div class="chatbot-messages" id="chatbotMessages">
+  <div class="msg bot">
+    Hi! Welcome to Dublin AI Bro. Ask me about chatbots, websites,
+    pricing, or local business automation.
+  </div>
+
+  <div class="quick-replies" id="quickReplies">
+    <button type="button" class="quick-reply-btn" data-message="What is your pricing?">Pricing</button>
+    <button type="button" class="quick-reply-btn" data-message="Tell me about websites">Websites</button>
+    <button type="button" class="quick-reply-btn" data-message="How do chatbots help businesses?">Chatbots</button>
+    <button type="button" class="quick-reply-btn" data-message="Can it help with bookings?">Booking</button>
+  </div>
+</div>
+
+        <form class="chatbot-input-area" id="chatbotForm">
+          <input
+            type="text"
+            id="chatbotInput"
+            placeholder="Type your message..."
+            autocomplete="off"
+          />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-shell">
+    <h2>Contact</h2>
+    <p class="section-intro">
+      Tell me a little about your business and what you want to build.
+    </p>
+
+    <div class="contact-layout">
+      <div class="contact-info-card">
+        <span class="mini-badge">Let’s Talk</span>
+        <h3>Bring AI to your business website.</h3>
+        <p>
+          Whether you need a modern website, a chatbot, or a full AI-powered
+          business solution, I can help you build something practical and professional.
+        </p>
+
+        <div class="contact-points">
+          <div class="contact-point">
+            <strong>Email</strong>
+            <span>aibro.ceausu@gmail.com</span>
+          </div>
+
+          <div class="contact-point">
+            <strong>Location</strong>
+            <span>Dublin, Ireland</span>
+          </div>
+
+          <div class="contact-point">
+            <strong>Response Time</strong>
+            <span>Usually within 24–48 hours</span>
+          </div>
+        </div>
+      </div>
+
+      <form
+  class="contact-form"
+  id="contactForm"
+  action="https://formspree.io/f/meervbda"
+  method="POST"
+>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="John Murphy" required />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="john@email.com" required />
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="business">Business Name</label>
+      <input type="text" id="business" name="business" placeholder="Murphy Barbers" />
+    </div>
+
+    <div class="form-group">
+      <label for="service">Service Needed</label>
+      <select id="service" name="service" required>
+        <option value="">Select a service</option>
+        <option value="starter-website">Starter Website</option>
+        <option value="business-website">Business Website</option>
+        <option value="website-ai-chatbot">Website + AI Chatbot</option>
+        <option value="custom">Custom Project</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Project Details</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="6"
+      placeholder="Tell me about your business, what you need, and any ideas you already have..."
+      required
+    ></textarea>
+  </div>
+
+  <input type="hidden" name="_subject" value="New enquiry from Dublin AI Bro website" />
+  <input type="hidden" name="_next" value="thank-you.html" />
+
+  <button type="submit" class="contact-submit-btn">Send Enquiry</button>
+  <p class="form-note">You’ll receive a reply by email after submitting your enquiry.</p>
+</form>
+    </div>
+  </div>
+</section>
+
+<script>
+  const chatbotForm = document.getElementById("chatbotForm");
+  const chatbotInput = document.getElementById("chatbotInput");
+  const chatbotMessages = document.getElementById("chatbotMessages");
+  const quickReplyButtons = document.querySelectorAll(".quick-reply-btn");
+
+  function addMessage(text, sender) {
+    const messageDiv = document.createElement("div");
+    messageDiv.classList.add("msg", sender);
+    messageDiv.textContent = text;
+    chatbotMessages.appendChild(messageDiv);
+    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+  }
+
+  function addTypingIndicator() {
+    const typingDiv = document.createElement("div");
+    typingDiv.classList.add("typing-indicator");
+    typingDiv.id = "typingIndicator";
+    typingDiv.innerHTML = `
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+      <span class="typing-dot"></span>
+    `;
+    chatbotMessages.appendChild(typingDiv);
+    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+  }
+
+  function removeTypingIndicator() {
+    const existingTyping = document.getElementById("typingIndicator");
+    if (existingTyping) {
+      existingTyping.remove();
+    }
+  }
+
+  function getBotReply(message) {
+    const msg = message.toLowerCase();
+
+    if (msg.includes("price") || msg.includes("pricing") || msg.includes("cost")) {
+      return "Starter websites begin from €799, business websites from €1,499, and website + AI chatbot packages from €1,999 plus monthly AI usage and support.";
+    }
+
+    if (msg.includes("barber") || msg.includes("restaurant") || msg.includes("salon") || msg.includes("shop")) {
+      return "Yes, this works very well for barbers, salons, restaurants, gyms, and other local businesses that get repeat customer questions.";
+    }
+
+    if (msg.includes("book") || msg.includes("booking") || msg.includes("appointment")) {
+      return "Yes, a chatbot can help with bookings, appointments, and customer enquiries depending on how the website is set up.";
+    }
+
+    if (msg.includes("website") || msg.includes("web")) {
+      return "Yes — I can build modern business websites and also add AI chatbot features directly into them.";
+    }
+
+    if (msg.includes("chatbot") || msg.includes("ai")) {
+      return "AI chatbots can answer FAQs, guide visitors, collect leads, and give your business a more modern customer experience.";
+    }
+
+    if (msg.includes("hello") || msg.includes("hi") || msg.includes("hey")) {
+      return "Hi there. How can I help you today?";
+    }
+
+    return "That’s a great question. This demo assistant can be customised to answer common customer questions for your business automatically.";
+  }
+
+  function handleUserMessage(userMessage) {
+    addMessage(userMessage, "user");
+    addTypingIndicator();
+
+    setTimeout(() => {
+      removeTypingIndicator();
+      const reply = getBotReply(userMessage);
+      addMessage(reply, "bot");
+    }, 900);
+  }
+
+  chatbotForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const userMessage = chatbotInput.value.trim();
+    if (!userMessage) return;
+
+    handleUserMessage(userMessage);
+    chatbotInput.value = "";
+  });
+
+  quickReplyButtons.forEach((button) => {
+    button.addEventListener("click", function () {
+      const message = this.dataset.message;
+      handleUserMessage(message);
+    });
+  });
+
+  
+</script>
+</body>
+</html>
